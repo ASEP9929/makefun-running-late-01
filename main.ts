@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Sorry I'm late: a goat stole my only clean shirt off the line, wore it better than me, and charged one banana to give it back.";
+  "Sorry I'm late — my neighbor's goat stole my only clean shirt, wore it better than me, and ransomed it back for exactly one banana.";
 
 function writeEntry(): void {
   try {
